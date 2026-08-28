@@ -1,0 +1,107 @@
+/* ==========================================
+   PANIER FLOTTANT
+========================================== */
+
+.panier-flottant {
+  position: fixed;
+  right: 25px;
+  bottom: 25px;
+
+  width: 65px;
+  height: 65px;
+
+  border: none;
+  border-radius: 50%;
+
+  background: #0b3d91;
+  color: white;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  cursor: pointer;
+
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+
+  z-index: 9999;
+
+  transition: all 0.3s ease;
+}
+
+.panier-flottant:hover {
+  transform: scale(1.1);
+
+  background: #f58220;
+
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}
+
+
+/* ==========================================
+   ICONE
+========================================== */
+
+.icone-panier {
+  font-size: 30px;
+  line-height: 1;
+}
+
+
+/* ==========================================
+   BADGE NOMBRE
+========================================== */
+
+.badge-panier {
+  position: absolute;
+
+  top: -5px;
+  right: -5px;
+
+  min-width: 25px;
+  height: 25px;
+
+  padding: 3px 6px;
+
+  border-radius: 50%;
+
+  background: #e63946;
+  color: white;
+
+  font-size: 13px;
+  font-weight: bold;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 2px solid white;
+}
+
+
+/* ==========================================
+   PETITE ANIMATION
+========================================== */
+
+@keyframes apparitionPanier {
+
+  0% {
+    transform: scale(0);
+    opacity: 0;
+  }
+
+  70% {
+    transform: scale(1.15);
+    opacity: 1;
+  }
+
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+
+}
+
+.panier-flottant {
+  animation: apparitionPanier 0.4s ease;
+}

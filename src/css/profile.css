@@ -1,0 +1,261 @@
+/* =========================
+   PAGE PROFIL MODERNE
+========================= */
+
+.profile-page{
+    min-height:100vh;
+    padding:60px 20px;
+    background:linear-gradient(135deg,#eef4ff 0%,#f8fafc 40%,#fff7ed 100%);
+    display:flex;
+    justify-content:center;
+    align-items:flex-start;
+    font-family:"Inter","Segoe UI",sans-serif;
+  }
+  
+  /* =========================
+     CARTE
+  ========================= */
+  
+  .client-card{
+    width:100%;
+    max-width:680px;
+    background:rgba(255,255,255,.78);
+    backdrop-filter:blur(18px);
+    -webkit-backdrop-filter:blur(18px);
+    border:1px solid rgba(255,255,255,.45);
+    border-radius:28px;
+    padding:42px;
+    box-shadow:
+      0 20px 60px rgba(15,23,42,.10),
+      0 8px 24px rgba(37,99,235,.08);
+    animation:fadeUp .6s ease;
+    position:relative;
+    overflow:hidden;
+  }
+  
+  .client-card::before{
+    content:"";
+    position:absolute;
+    top:-120px;
+    right:-120px;
+    width:260px;
+    height:260px;
+    background:radial-gradient(circle,#2563eb22 0%,transparent 70%);
+  }
+  
+  .client-card::after{
+    content:"";
+    position:absolute;
+    bottom:-120px;
+    left:-120px;
+    width:260px;
+    height:260px;
+    background:radial-gradient(circle,#f5822022 0%,transparent 70%);
+  }
+  
+  @keyframes fadeUp{
+    from{
+      opacity:0;
+      transform:translateY(28px) scale(.98);
+    }
+    to{
+      opacity:1;
+      transform:translateY(0) scale(1);
+    }
+  }
+  
+  .client-card h1{
+    text-align:center;
+    color:#0f172a;
+    font-size:32px;
+    font-weight:700;
+    margin-bottom:10px;
+  }
+  
+  .profile-header p{
+    text-align:center;
+    color:#64748b;
+    font-size:15px;
+    margin-bottom:28px;
+  }
+  
+  /* =========================
+     AVATAR
+  ========================= */
+  
+  .avatar-wrapper{
+    display:flex;
+    justify-content:center;
+    margin-bottom:28px;
+  }
+  
+  .profile-avatar {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto 30px;
+    border: 4px solid white;
+    box-shadow:
+      0 12px 30px rgba(37, 99, 235, 0.25),
+      0 0 0 8px rgba(37, 99, 235, 0.08);
+    transition: transform 0.3s ease;
+  }
+  
+  .profile-avatar:hover {
+    transform: scale(1.05);
+  }
+  /* =========================
+     FORMULAIRE
+  ========================= */
+  
+  .client-card form{
+    display:flex;
+    flex-direction:column;
+    gap:18px;
+  }
+  
+  .input-group{
+    display:flex;
+    flex-direction:column;
+    gap:8px;
+  }
+  
+  .input-group label{
+    font-size:14px;
+    font-weight:600;
+    color:#334155;
+  }
+  
+  .client-card input{
+    width:100%;
+    padding:15px 16px;
+    border-radius:16px;
+    border:1px solid #e2e8f0;
+    background:#ffffff;
+    font-size:15px;
+    transition:.25s ease;
+  }
+  
+  .client-card input:focus{
+    outline:none;
+    border-color:#2563eb;
+    box-shadow:0 0 0 4px rgba(37,99,235,.12);
+    transform:translateY(-1px);
+  }
+  
+  /* =========================
+     BOUTON MODIFIER
+  ========================= */
+  
+  .edit-btn{
+    width:100%;
+    margin-top:8px;
+    padding:15px;
+    border:none;
+    border-radius:16px;
+    background:linear-gradient(135deg,#2563eb,#1d4ed8);
+    color:white;
+    font-size:16px;
+    font-weight:700;
+    cursor:pointer;
+    transition:.25s ease;
+    box-shadow:0 12px 28px rgba(37,99,235,.28);
+  }
+  
+  .edit-btn:hover{
+    transform:translateY(-2px);
+    box-shadow:0 16px 34px rgba(37,99,235,.34);
+  }
+  
+  /* =========================
+     MENU
+  ========================= */
+  
+  .profile-buttons{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:16px;
+    margin:30px 0 12px;
+  }
+  
+  .profile-buttons a{
+    text-decoration:none;
+  }
+  
+  .profile-buttons button{
+    width:100%;
+    padding:15px 18px;
+    border:none;
+    border-radius:18px;
+    background:#ffffff;
+    color:#0f172a;
+    font-size:15px;
+    font-weight:700;
+    cursor:pointer;
+    transition:.25s ease;
+    border:1px solid #e2e8f0;
+    box-shadow:0 6px 18px rgba(15,23,42,.06);
+  }
+  
+  .profile-buttons button:hover{
+    transform:translateY(-3px);
+    background:linear-gradient(135deg,#f58220,#fb923c);
+    color:white;
+    border-color:transparent;
+    box-shadow:0 14px 30px rgba(245,130,32,.30);
+  }
+  
+  /* =========================
+     DECONNEXION
+  ========================= */
+  
+  .logout-btn{
+    width:100%;
+    margin-top:14px;
+    padding:15px;
+    border:none;
+    border-radius:16px;
+    background:#0f172a;
+    color:white;
+    font-size:16px;
+    font-weight:700;
+    cursor:pointer;
+    transition:.25s ease;
+  }
+  
+  .logout-btn:hover{
+    background:#ef4444;
+    transform:translateY(-2px);
+    box-shadow:0 14px 28px rgba(239,68,68,.28);
+  }
+  
+  /* =========================
+     MOBILE
+  ========================= */
+  
+  @media (max-width:700px){
+  
+    .profile-page{
+      padding:28px 14px;
+    }
+  
+    .client-card{
+      padding:28px 22px;
+      border-radius:22px;
+    }
+  
+    .client-card h1{
+      font-size:28px;
+    }
+  
+    .profile-buttons{
+      grid-template-columns:1fr;
+    }
+  
+    .profile-avatar{
+      width:120px;
+      height:120px;
+    }
+  }

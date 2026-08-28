@@ -1,0 +1,618 @@
+
+.produits-page {
+    min-height: 100vh;
+    padding: 50px 7%;
+    background: #f5f7fa;
+}
+
+ */
+
+.produits-header {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.produits-header h1 {
+    color: #0b3d91;
+    font-size: 38px;
+    margin: 0 0 15px;
+    font-weight: 700;
+}
+
+.produits-header p {
+    color: #6b7280;
+    font-size: 17px;
+    margin: 0 auto;
+    max-width: 650px;
+    line-height: 1.6;
+}
+
+/* Petite ligne décorative */
+.produits-header h1::after {
+    content: "";
+    display: block;
+    width: 70px;
+    height: 4px;
+    background: #f58220;
+    border-radius: 10px;
+    margin: 12px auto 0;
+}
+
+/* ==============================
+   CONTENEUR DES PRODUITS
+   ============================== */
+
+.produits-container {
+    max-width: 1250px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 28px;
+}
+
+/* ==============================
+   CARTE PRODUIT
+   ============================== */
+
+.produit-card {
+    background: white;
+    border-radius: 16px;
+    overflow: hidden;
+
+    border: 1px solid #e5e7eb;
+
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.08);
+
+    transition: all 0.3s ease;
+
+    display: flex;
+    flex-direction: column;
+}
+
+/* Effet au survol */
+.produit-card:hover {
+    transform: translateY(-8px);
+    border-color: #1769e0;
+
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.14);
+}
+
+/* ==============================
+   IMAGE
+   ============================== */
+
+.produit-image {
+    height: 220px;
+    padding: 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #ffffff;
+}
+
+.produit-image img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: contain;
+
+    transition: transform 0.3s ease;
+}
+
+/* Zoom de l'image */
+.produit-card:hover .produit-image img {
+    transform: scale(1.08);
+}
+
+/* ==============================
+   INFORMATIONS PRODUIT
+   ============================== */
+
+.produit-info {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+/* Nom */
+.produit-info h2 {
+    color: #172033;
+    font-size: 19px;
+
+    margin: 0 0 10px;
+
+    min-height: 46px;
+}
+
+/* Description */
+.description {
+    color: #6b7280;
+
+    font-size: 14px;
+    line-height: 1.6;
+
+    margin: 0 0 15px;
+
+    min-height: 67px;
+}
+
+/* ==============================
+   PRIX
+   ============================== */
+
+.prix {
+    color: #1769e0;
+
+    font-size: 23px;
+    font-weight: bold;
+
+    margin: auto 0 18px;
+}
+
+/* ==============================
+   BOUTON PANIER
+   ============================== */
+
+.btn-panier {
+    width: 100%;
+
+    padding: 12px 15px;
+
+    border: none;
+    border-radius: 8px;
+
+    background: #1769e0;
+    color: white;
+
+    font-size: 15px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+}
+
+/* Hover bouton */
+.btn-panier:hover {
+    background: #dd7119;
+
+    transform: translateY(-2px);
+
+    box-shadow: 0 5px 12px rgba(23, 105, 224, 0.3);
+}
+
+/* Quand on clique */
+.btn-panier:active {
+    transform: scale(0.97);
+}
+
+/* ==============================
+   TABLETTE
+   ============================== */
+
+@media (max-width: 1100px) {
+
+    .produits-container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+}
+
+/* ==============================
+   PETITE TABLETTE
+   ============================== */
+
+@media (max-width: 800px) {
+
+    .produits-page {
+        padding: 40px 5%;
+    }
+
+    .produits-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+    .produits-header h1 {
+        font-size: 32px;
+    }
+
+}
+
+/* ==============================
+   TÉLÉPHONE
+   ============================== */
+
+@media (max-width: 550px) {
+
+    .produits-page {
+        padding: 30px 5%;
+    }
+
+    .produits-header h1 {
+        font-size: 28px;
+    }
+
+    .produits-header p {
+        font-size: 15px;
+    }
+
+    .produits-container {
+        grid-template-columns: 1fr;
+    }
+
+    .produit-image {
+        height: 240px;
+    }
+
+}
+/* ==============================
+   PAGE PANIER
+   ============================== */
+
+.panier-page {
+    min-height: 100vh;
+    padding: 50px 7%;
+    background: #f5f7fa;
+}
+
+/* Header panier */
+.panier-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.panier-header h1 {
+    color: #0b3d91;
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.panier-header p {
+    color: #777;
+    font-size: 16px;
+}
+
+/* ==============================
+   PANIER VIDE
+   ============================== */
+
+.panier-vide {
+    max-width: 600px;
+    margin: 50px auto;
+    background: white;
+    padding: 50px;
+    text-align: center;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+.panier-vide-icon {
+    font-size: 60px;
+    margin-bottom: 15px;
+}
+
+.panier-vide h2 {
+    color: #172033;
+}
+
+.panier-vide p {
+    color: #777;
+    margin-bottom: 25px;
+}
+
+/* ==============================
+   CONTENU PANIER
+   ============================== */
+
+.panier-content {
+    max-width: 1200px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 30px;
+}
+
+/* ==============================
+   PRODUITS
+   ============================== */
+
+.panier-produits {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.panier-produit {
+    background: white;
+    border-radius: 15px;
+    padding: 20px;
+
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+/* Image */
+.panier-image {
+    width: 120px;
+    height: 120px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.panier-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* Informations */
+.panier-info {
+    flex: 1;
+}
+
+.panier-info h2 {
+    font-size: 18px;
+    color: #172033;
+    margin-bottom: 8px;
+}
+
+.panier-info p {
+    color: #777;
+    font-size: 14px;
+}
+
+/* ==============================
+   QUANTITÉ
+   ============================== */
+
+.quantite {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.quantite button {
+    width: 32px;
+    height: 32px;
+
+    border: none;
+    border-radius: 6px;
+
+    background: #1769e0;
+    color: white;
+
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.quantite button:hover {
+    background: #0b3d91;
+}
+
+.quantite span {
+    min-width: 25px;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* ==============================
+   PRIX
+   ============================== */
+
+.panier-prix {
+    text-align: right;
+}
+
+.panier-prix strong {
+    display: block;
+    color: #1769e0;
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+/* Supprimer */
+.btn-supprimer {
+    border: none;
+    background: transparent;
+    color: #e53935;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.btn-supprimer:hover {
+    text-decoration: underline;
+}
+
+/* ==============================
+   VIDER PANIER
+   ============================== */
+
+.btn-vider {
+    align-self: flex-start;
+
+    padding: 11px 18px;
+
+    border: none;
+    border-radius: 8px;
+
+    background: #e53935;
+    color: white;
+
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.btn-vider:hover {
+    background: #c62828;
+}
+
+/* ==============================
+   RÉSUMÉ
+   ============================== */
+
+.panier-resume {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+
+    height: fit-content;
+}
+
+.panier-resume h2 {
+    color: #0b3d91;
+    margin-top: 0;
+    margin-bottom: 25px;
+}
+
+.resume-ligne {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+    color: #666;
+}
+
+.resume-ligne strong {
+    color: #172033;
+}
+
+.panier-resume hr {
+    border: 0;
+    border-top: 1px solid #ddd;
+    margin: 20px 0;
+}
+
+.resume-total {
+    display: flex;
+    justify-content: space-between;
+    font-size: 22px;
+    margin-bottom: 25px;
+}
+
+.resume-total strong {
+    color: #1769e0;
+}
+
+/* ==============================
+   BOUTONS
+   ============================== */
+
+.btn-paiement,
+.btn-continuer {
+    display: block;
+    text-align: center;
+
+    padding: 13px;
+
+    border-radius: 8px;
+
+    text-decoration: none;
+    font-weight: bold;
+
+    margin-top: 12px;
+}
+
+.btn-paiement {
+    background: #1769e0;
+    color: white;
+}
+
+.btn-paiement:hover {
+    background: #0b3d91;
+}
+
+.btn-continuer {
+    background: #f58220;
+    color: white;
+}
+
+.btn-continuer:hover {
+    background: #d96b0b;
+}
+
+/* ==============================
+   RESPONSIVE
+   ============================== */
+
+@media (max-width: 900px) {
+
+    .panier-content {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .panier-page {
+        padding: 30px 5%;
+    }
+
+    .panier-produit {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .panier-image {
+        width: 150px;
+        height: 150px;
+    }
+
+    .panier-prix {
+        text-align: center;
+        width: 100%;
+    }
+
+    .quantite {
+        justify-content: center;
+    }
+
+}
+.social-links {
+    display: flex;
+    gap: 20px;
+  }
+  
+  .social-links a {
+    width: 50px;
+    height: 50px;
+    background: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    transition: 0.3s;
+  }
+  
+  .social-links svg {
+    font-size: 24px;
+  }
+  
+  .social-links a:nth-child(1) svg {
+    color: #1877f2;
+  }
+  
+  .social-links a:nth-child(2) svg {
+    color: #e1306c;
+  }
+  
+  .social-links a:nth-child(3) svg {
+    color: #0a66c2;
+  }
+  
+  .social-links a:hover {
+    transform: scale(1.1);
+  }

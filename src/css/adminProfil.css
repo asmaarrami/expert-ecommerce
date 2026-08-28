@@ -1,0 +1,173 @@
+/* =========================
+   PAGE PROFIL ADMIN
+========================= */
+
+.admin-title {
+  font-size: 30px;
+  font-weight: 700;
+  color: #0b3d91;
+  margin: 0 0 30px 0;
+  position: relative;
+  padding-left: 15px;
+}
+
+.admin-title::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 5px;
+  width: 5px;
+  height: 30px;
+  background: #f58220;
+  border-radius: 5px;
+}
+
+/* =========================
+   CONTENEUR DU FORMULAIRE
+========================= */
+
+.admin-form-container {
+  width: 100%;
+  max-width: 750px;
+  background: #ffffff;
+  padding: 35px 40px;
+  border-radius: 18px;
+  box-shadow: 0 8px 30px rgba(11, 61, 145, 0.10);
+  border: 1px solid #e8edf5;
+  margin-bottom: 30px;
+}
+
+/* =========================
+   FORMULAIRE
+========================= */
+
+.admin-form-container form {
+  display: flex;
+  flex-direction: column;
+}
+
+/* =========================
+   LABELS
+========================= */
+
+.admin-form-container label {
+  font-size: 15px;
+  font-weight: 600;
+  color: #26364d;
+  margin-bottom: 8px;
+  margin-top: 18px;
+}
+
+.admin-form-container label:first-child {
+  margin-top: 0;
+}
+
+/* =========================
+   INPUTS
+========================= */
+
+.admin-form-container input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 14px 16px;
+  border: 1px solid #d7deea;
+  border-radius: 10px;
+  background: #f8fafc;
+  color: #26364d;
+  font-size: 15px;
+  outline: none;
+  transition: all 0.25s ease;
+}
+
+.admin-form-container input::placeholder {
+  color: #9aa6b5;
+}
+
+/* Focus */
+
+.admin-form-container input:focus {
+  border-color: #0b3d91;
+  background: #ffffff;
+  box-shadow: 0 0 0 4px rgba(11, 61, 145, 0.08);
+}
+
+/* =========================
+   BOUTON ENREGISTRER
+========================= */
+
+.admin-form-container button {
+  margin-top: 30px;
+  width: 100%;
+  padding: 14px 20px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(
+    135deg,
+    #0b3d91,
+    #1557b0
+  );
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  box-shadow: 0 5px 15px rgba(11, 61, 145, 0.20);
+}
+
+.admin-form-container button:hover {
+  transform: translateY(-2px);
+  background: linear-gradient(
+    135deg,
+    #092f70,
+    #0b3d91
+  );
+  box-shadow: 0 8px 20px rgba(11, 61, 145, 0.28);
+}
+
+.admin-form-container button:active {
+  transform: translateY(0);
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+
+  .admin-title {
+    font-size: 25px;
+    margin-bottom: 25px;
+  }
+
+  .admin-form-container {
+    padding: 25px 20px;
+    border-radius: 14px;
+  }
+
+  .admin-form-container input {
+    padding: 13px 14px;
+  }
+
+  .admin-form-container button {
+    padding: 13px;
+  }
+}
+
+@media (max-width: 480px) {
+
+  .admin-title {
+    font-size: 22px;
+  }
+
+  .admin-form-container {
+    padding: 20px 15px;
+  }
+
+  .admin-form-container label {
+    font-size: 14px;
+  }
+
+  .admin-form-container input {
+    font-size: 14px;
+  }
+}

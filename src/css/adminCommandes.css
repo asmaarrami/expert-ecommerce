@@ -1,0 +1,765 @@
+/* =========================================================
+   ADMIN - COMMANDES
+========================================================= */
+
+.admin-commandes {
+  min-height: 80vh;
+
+  background: #f5f7fb;
+
+  padding: 50px 20px;
+
+  font-family: "Inter", "Segoe UI", Arial, sans-serif;
+}
+
+
+/* =========================================================
+   TITRE
+========================================================= */
+
+.admin-commandes h1 {
+  text-align: center;
+
+  color: #172033;
+
+  margin-bottom: 40px;
+}
+
+
+/* =========================================================
+   TITRE ADMIN LISTE
+========================================================= */
+
+.admin-list-header {
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  margin-bottom: 25px;
+}
+
+.admin-list-header h2 {
+  margin: 0 0 7px;
+
+  color: #0b3d91;
+
+  font-size: 27px;
+
+  font-weight: 750;
+}
+
+.admin-list-header p {
+  margin: 0;
+
+  color: #6b7280;
+
+  font-size: 14px;
+}
+
+
+/* =========================================================
+   CONTAINER
+========================================================= */
+
+.admin-container {
+  max-width: 1200px;
+
+  margin: auto;
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 25px;
+}
+
+
+/* =========================================================
+   TABLE CONTAINER
+========================================================= */
+
+.admin-table-container {
+  width: 100%;
+
+  background: #ffffff;
+
+  border-radius: 18px;
+
+  overflow-x: auto;
+
+  box-shadow:
+    0 10px 35px rgba(15, 35, 70, 0.08);
+
+  border: 1px solid #e8edf4;
+}
+
+
+/* =========================================================
+   TABLE
+========================================================= */
+
+.admin-table {
+  width: 100%;
+
+  border-collapse: collapse;
+
+  min-width: 900px;
+}
+
+
+/* =========================================================
+   HEADER TABLE
+========================================================= */
+
+.admin-table thead {
+  background: #0b3d91;
+}
+
+.admin-table th {
+  padding: 17px 18px;
+
+  color: #0b3d91;
+
+  font-size: 13px;
+
+  font-weight: 700;
+
+  text-align: left;
+
+  white-space: nowrap;
+}
+
+
+/* =========================================================
+   LIGNES
+========================================================= */
+
+.admin-table tbody tr {
+  border-bottom: 1px solid #edf0f5;
+
+  transition: background 0.2s ease;
+}
+
+.admin-table tbody tr:hover {
+  background: #f8fbff;
+}
+
+.admin-table tbody tr:last-child {
+  border-bottom: none;
+}
+
+
+/* =========================================================
+   CELLULES
+========================================================= */
+
+.admin-table td {
+  padding: 18px;
+
+  color: #374151;
+
+  font-size: 14px;
+
+  vertical-align: middle;
+}
+
+
+/* =========================================================
+   NUMERO COMMANDE
+========================================================= */
+
+.numero-commande {
+  color: #0b3d91;
+
+  font-size: 14px;
+
+  font-weight: 750;
+}
+
+
+/* =========================================================
+   INFORMATIONS CLIENT
+========================================================= */
+
+.client-commande {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 4px;
+}
+
+.client-commande strong {
+  color: #26364d;
+
+  font-size: 14px;
+}
+
+.client-commande small {
+  color: #8a94a6;
+
+  font-size: 12px;
+}
+
+
+/* =========================================================
+   TOTAL
+========================================================= */
+
+.commande-total {
+  color: #172033;
+
+  font-size: 15px;
+}
+
+
+/* =========================================================
+   STATUT - CONTAINER
+========================================================= */
+
+.statut-container {
+  display: flex;
+
+  align-items: center;
+
+  gap: 8px;
+
+  flex-wrap: wrap;
+}
+
+
+/* =========================================================
+   SELECT STATUT
+========================================================= */
+
+.statut-select {
+  min-width: 150px;
+
+  height: 39px;
+
+  padding: 0 34px 0 12px;
+
+  border: 1px solid #d7dfeb;
+
+  border-radius: 9px;
+
+  background: #ffffff;
+
+  color: #24344d;
+
+  font-family: inherit;
+
+  font-size: 13px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  outline: none;
+
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease,
+    transform 0.2s ease;
+}
+
+.statut-select:hover {
+  border-color: #0b3d91;
+}
+
+.statut-select:focus {
+  border-color: #0b3d91;
+
+  box-shadow:
+    0 0 0 3px rgba(11, 61, 145, 0.10);
+}
+
+
+/* =========================================================
+   COULEURS DES STATUTS
+========================================================= */
+
+.statut-en-attente {
+  color: #9a6700;
+
+  background: #fff8df;
+
+  border-color: #f2d48a;
+}
+
+.statut-en-préparation {
+  color: #0b3d91;
+
+  background: #eef5ff;
+
+  border-color: #b9d1f5;
+}
+
+.statut-expédiée {
+  color: #9a4d00;
+
+  background: #fff3e8;
+
+  border-color: #f3c79e;
+}
+
+.statut-livrée {
+  color: #087443;
+
+  background: #eafaf2;
+
+  border-color: #a8dfc3;
+}
+
+.statut-annulée {
+  color: #b42318;
+
+  background: #fff0ef;
+
+  border-color: #f0b7b2;
+}
+
+
+/* =========================================================
+   BOUTON ENREGISTRER
+========================================================= */
+
+.btn-enregistrer-statut {
+  height: 39px;
+
+  padding: 0 15px;
+
+  border: none;
+
+  border-radius: 9px;
+
+  background: #f58220;
+
+  color: #ffffff;
+
+  font-family: inherit;
+
+  font-size: 12px;
+
+  font-weight: 700;
+
+  cursor: pointer;
+
+  white-space: nowrap;
+
+  box-shadow:
+    0 4px 10px rgba(245, 130, 32, 0.20);
+
+  transition:
+    background 0.2s ease,
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.btn-enregistrer-statut:hover {
+  background: #e66f0b;
+
+  transform: translateY(-1px);
+
+  box-shadow:
+    0 6px 15px rgba(245, 130, 32, 0.28);
+}
+
+.btn-enregistrer-statut:active {
+  transform: translateY(0);
+}
+
+.btn-enregistrer-statut:disabled {
+  opacity: 0.6;
+
+  cursor: wait;
+
+  transform: none;
+
+  box-shadow: none;
+}
+
+
+/* =========================================================
+   BOUTON DETAILS
+========================================================= */
+
+.edit-btn {
+  display: inline-flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  min-width: 75px;
+
+  height: 36px;
+
+  padding: 0 14px;
+
+  border-radius: 8px;
+
+  background: #0b3d91;
+
+  color: #ffffff;
+
+  text-decoration: none;
+
+  font-size: 13px;
+
+  font-weight: 650;
+
+  transition:
+    background 0.2s ease,
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.edit-btn:hover {
+  background: #082f70;
+
+  color: #ffffff;
+
+  transform: translateY(-1px);
+
+  box-shadow:
+    0 5px 12px rgba(11, 61, 145, 0.20);
+}
+
+
+/* =========================================================
+   MESSAGE VIDE
+========================================================= */
+
+.empty {
+  padding: 50px 20px;
+
+  text-align: center;
+
+  color: #7b8494;
+
+  font-size: 15px;
+}
+
+
+/* =========================================================
+   CARTE ADMIN
+========================================================= */
+
+.admin-card {
+  background: #ffffff;
+
+  padding: 30px;
+
+  border-radius: 22px;
+
+  box-shadow:
+    0 15px 40px rgba(0, 0, 0, 0.08);
+
+  border: 1px solid #edf0f5;
+}
+
+
+/* =========================================================
+   TOP DE LA CARTE
+========================================================= */
+
+.admin-top {
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  gap: 20px;
+}
+
+.admin-top span {
+  background: #0b3d91;
+
+  color: #ffffff;
+
+  padding: 8px 18px;
+
+  border-radius: 20px;
+
+  font-size: 13px;
+
+  font-weight: 600;
+}
+
+
+/* =========================================================
+   INFORMATIONS CLIENT
+========================================================= */
+
+.client-info {
+  background: #f8fafc;
+
+  padding: 20px;
+
+  border-radius: 15px;
+
+  margin: 20px 0;
+
+  border: 1px solid #edf1f6;
+}
+
+
+/* =========================================================
+   ACTIONS
+========================================================= */
+
+.actions {
+  display: flex;
+
+  gap: 12px;
+
+  align-items: center;
+}
+
+.actions select {
+  padding: 12px;
+
+  border-radius: 10px;
+
+  border: 1px solid #d9e1ec;
+
+  background: #ffffff;
+
+  outline: none;
+
+  cursor: pointer;
+}
+
+.actions select:focus {
+  border-color: #0b3d91;
+
+  box-shadow:
+    0 0 0 3px rgba(11, 61, 145, 0.08);
+}
+
+
+.actions button {
+  background: #ef4444;
+
+  color: #ffffff;
+
+  border: none;
+
+  padding: 12px 20px;
+
+  border-radius: 10px;
+
+  cursor: pointer;
+
+  font-weight: 600;
+
+  transition: 0.2s ease;
+}
+
+.actions button:hover {
+  background: #dc2626;
+
+  transform: translateY(-1px);
+}
+
+
+/* =========================================================
+   TITRE DETAIL
+========================================================= */
+
+.admin-title {
+  color: #0b3d91;
+
+  margin-bottom: 25px;
+}
+
+
+/* =========================================================
+   DETAIL COMMANDE
+========================================================= */
+
+.commande-detail {
+  background: #ffffff;
+
+  padding: 30px;
+
+  border-radius: 16px;
+
+  border: 1px solid #edf0f5;
+
+  box-shadow:
+    0 10px 30px rgba(15, 35, 70, 0.07);
+}
+
+.commande-detail h3 {
+  color: #0b3d91;
+
+  margin-top: 25px;
+
+  margin-bottom: 15px;
+}
+
+
+/* =========================================================
+   SELECT DETAIL
+========================================================= */
+
+.commande-detail select {
+  padding: 12px 15px;
+
+  border-radius: 9px;
+
+  border: 1px solid #d9e1ec;
+
+  background: #ffffff;
+
+  color: #26364d;
+
+  outline: none;
+
+  cursor: pointer;
+}
+
+.commande-detail select:focus {
+  border-color: #0b3d91;
+
+  box-shadow:
+    0 0 0 3px rgba(11, 61, 145, 0.08);
+}
+
+
+/* =========================================================
+   PRODUIT COMMANDE
+========================================================= */
+
+.commande-produit {
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  gap: 20px;
+
+  padding: 15px;
+
+  border-bottom: 1px solid #eee;
+}
+
+.commande-produit:last-child {
+  border-bottom: none;
+}
+
+
+/* =========================================================
+   STATUT GENERAL
+========================================================= */
+
+.commande-statut {
+  display: inline-block;
+
+  padding: 6px 12px;
+
+  border-radius: 15px;
+
+  background: #fff3cd;
+
+  color: #856404;
+
+  font-size: 12px;
+
+  font-weight: 700;
+}
+
+
+/* =========================================================
+   RESPONSIVE TABLETTE
+========================================================= */
+
+@media (max-width: 900px) {
+
+  .admin-table-container {
+    overflow-x: auto;
+  }
+
+  .admin-list-header {
+    flex-direction: column;
+
+    align-items: flex-start;
+
+    gap: 10px;
+  }
+
+}
+
+
+/* =========================================================
+   RESPONSIVE MOBILE
+========================================================= */
+
+@media (max-width: 600px) {
+
+  .admin-commandes {
+    padding: 30px 12px;
+  }
+
+  .admin-commandes h1 {
+    font-size: 25px;
+
+    margin-bottom: 25px;
+  }
+
+  .admin-list-header h2 {
+    font-size: 23px;
+  }
+
+  .admin-card {
+    padding: 20px;
+
+    border-radius: 16px;
+  }
+
+  .admin-top {
+    flex-direction: column;
+
+    align-items: flex-start;
+  }
+
+  .actions {
+    flex-direction: column;
+
+    align-items: stretch;
+
+    width: 100%;
+  }
+
+  .actions select,
+  .actions button {
+    width: 100%;
+  }
+
+  .commande-produit {
+    flex-direction: column;
+
+    align-items: flex-start;
+  }
+
+  .statut-container {
+    align-items: stretch;
+
+    flex-direction: column;
+  }
+
+  .statut-select {
+    width: 100%;
+  }
+
+  .btn-enregistrer-statut {
+    width: 100%;
+  }
+
+}

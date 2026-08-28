@@ -1,0 +1,428 @@
+/* =========================================================
+   PAGE PAIEMENT - DESIGN MODERNE
+========================================================= */
+
+.paiement-page {
+  min-height: calc(100vh - 160px);
+  padding: 60px 20px 80px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #f4f8ff 0%,
+      #ffffff 50%,
+      #fff8f2 100%
+    );
+
+  font-family: "Inter", "Segoe UI", Arial, sans-serif;
+
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+
+/* =========================================================
+   CONTENEUR PRINCIPAL
+========================================================= */
+
+.paiement-container {
+  width: 100%;
+  max-width: 760px;
+
+  background: #ffffff;
+
+  padding: 45px 50px;
+
+  border-radius: 22px;
+
+  border: 1px solid #e7edf5;
+
+  box-shadow:
+    0 20px 50px rgba(11, 61, 145, 0.10),
+    0 4px 15px rgba(0, 0, 0, 0.04);
+
+  position: relative;
+  overflow: hidden;
+}
+
+
+/* Petite ligne décorative supérieure */
+
+.paiement-container::before {
+  content: "";
+
+  position: absolute;
+
+  top: 0;
+  left: 0;
+
+  width: 100%;
+  height: 5px;
+
+  background: linear-gradient(
+    90deg,
+    #0b3d91,
+    #155fc5,
+    #f58220
+  );
+}
+
+
+/* =========================================================
+   TITRE
+========================================================= */
+
+.paiement-container h1 {
+  margin: 5px 0 10px;
+
+  color: #0b3d91;
+
+  font-size: 32px;
+  font-weight: 750;
+
+  letter-spacing: -0.5px;
+
+  text-align: center;
+}
+
+
+/* =========================================================
+   INTRODUCTION
+========================================================= */
+
+.paiement-intro {
+  margin: 0 auto 35px;
+
+  max-width: 560px;
+
+  color: #6b7280;
+
+  font-size: 15px;
+
+  line-height: 1.6;
+
+  text-align: center;
+}
+
+
+/* =========================================================
+   FORMULAIRE
+========================================================= */
+
+.paiement-form {
+  width: 100%;
+}
+
+
+/* =========================================================
+   TITRE SECTION
+========================================================= */
+
+.paiement-form h2 {
+  position: relative;
+
+  margin: 0 0 28px;
+
+  padding-bottom: 12px;
+
+  color: #172554;
+
+  font-size: 21px;
+  font-weight: 700;
+
+  border-bottom: 1px solid #e5eaf1;
+}
+
+
+/* Petite ligne orange */
+
+.paiement-form h2::after {
+  content: "";
+
+  position: absolute;
+
+  bottom: -1px;
+  left: 0;
+
+  width: 65px;
+  height: 3px;
+
+  background: #f58220;
+
+  border-radius: 5px;
+}
+
+
+/* =========================================================
+   GROUPE
+========================================================= */
+
+.form-group {
+  margin-bottom: 22px;
+}
+
+
+/* =========================================================
+   LABEL
+========================================================= */
+
+.form-group label {
+  display: block;
+
+  margin-bottom: 8px;
+
+  color: #26364d;
+
+  font-size: 14px;
+
+  font-weight: 650;
+}
+
+
+/* =========================================================
+   INPUT + SELECT
+========================================================= */
+
+.form-group input,
+.form-group select {
+  width: 100%;
+
+  height: 52px;
+
+  padding: 0 16px;
+
+  box-sizing: border-box;
+
+  border: 1px solid #d9e1ec;
+
+  border-radius: 11px;
+
+  background: #fbfcfe;
+
+  color: #1f2937;
+
+  font-family: inherit;
+
+  font-size: 15px;
+
+  outline: none;
+
+  transition:
+    border-color 0.25s ease,
+    box-shadow 0.25s ease,
+    background 0.25s ease,
+    transform 0.2s ease;
+}
+
+
+/* =========================================================
+   PLACEHOLDER
+========================================================= */
+
+.form-group input::placeholder {
+  color: #9aa5b5;
+}
+
+
+/* =========================================================
+   FOCUS
+========================================================= */
+
+.form-group input:focus,
+.form-group select:focus {
+  background: #ffffff;
+
+  border-color: #0b3d91;
+
+  box-shadow:
+    0 0 0 4px rgba(11, 61, 145, 0.09);
+
+  transform: translateY(-1px);
+}
+
+
+/* =========================================================
+   SELECT
+========================================================= */
+
+.form-group select {
+  cursor: pointer;
+
+  appearance: none;
+
+  background-image:
+    linear-gradient(45deg, transparent 50%, #0b3d91 50%),
+    linear-gradient(135deg, #0b3d91 50%, transparent 50%);
+
+  background-position:
+    calc(100% - 20px) 22px,
+    calc(100% - 14px) 22px;
+
+  background-size:
+    6px 6px,
+    6px 6px;
+
+  background-repeat: no-repeat;
+
+  padding-right: 45px;
+}
+
+
+/* =========================================================
+   OPTION
+========================================================= */
+
+.form-group select option {
+  color: #1f2937;
+
+  background: #ffffff;
+}
+
+
+/* =========================================================
+   BOUTON CONFIRMER
+========================================================= */
+
+.btn-confirmer {
+  width: 100%;
+
+  height: 56px;
+
+  margin-top: 12px;
+
+  border: none;
+
+  border-radius: 12px;
+
+  background: linear-gradient(
+    135deg,
+    #f58220,
+    #e96f0c
+  );
+
+  color: #ffffff;
+
+  font-family: inherit;
+
+  font-size: 16px;
+
+  font-weight: 700;
+
+  letter-spacing: 0.2px;
+
+  cursor: pointer;
+
+  box-shadow:
+    0 8px 20px rgba(245, 130, 32, 0.25);
+
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    background 0.25s ease;
+}
+
+
+/* =========================================================
+   HOVER BOUTON
+========================================================= */
+
+.btn-confirmer:hover {
+  background: linear-gradient(
+    135deg,
+    #e96f0c,
+    #d85f08
+  );
+
+  transform: translateY(-2px);
+
+  box-shadow:
+    0 12px 25px rgba(245, 130, 32, 0.32);
+}
+
+
+/* =========================================================
+   ACTIVE
+========================================================= */
+
+.btn-confirmer:active {
+  transform: translateY(0);
+
+  box-shadow:
+    0 5px 12px rgba(245, 130, 32, 0.22);
+}
+
+
+/* =========================================================
+   RESPONSIVE TABLETTE
+========================================================= */
+
+@media (max-width: 768px) {
+
+  .paiement-page {
+    padding: 40px 15px 60px;
+  }
+
+  .paiement-container {
+    padding: 38px 30px;
+
+    border-radius: 18px;
+  }
+
+  .paiement-container h1 {
+    font-size: 28px;
+  }
+
+}
+
+
+/* =========================================================
+   RESPONSIVE MOBILE
+========================================================= */
+
+@media (max-width: 480px) {
+
+  .paiement-page {
+    padding: 25px 12px 45px;
+  }
+
+  .paiement-container {
+    padding: 32px 20px;
+
+    border-radius: 16px;
+  }
+
+  .paiement-container h1 {
+    font-size: 24px;
+
+    line-height: 1.3;
+  }
+
+  .paiement-intro {
+    font-size: 14px;
+
+    margin-bottom: 28px;
+  }
+
+  .paiement-form h2 {
+    font-size: 18px;
+  }
+
+  .form-group {
+    margin-bottom: 18px;
+  }
+
+  .form-group input,
+  .form-group select {
+    height: 50px;
+
+    font-size: 14px;
+  }
+
+  .btn-confirmer {
+    height: 53px;
+
+    font-size: 15px;
+  }
+
+}
